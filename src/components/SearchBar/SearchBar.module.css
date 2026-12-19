@@ -40,6 +40,15 @@
   border: 1px solid #ccc;
   border-radius: 4px;
   width: 240px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.input:focus {
+  border-color: #6ea8e5;
+  outline: 2px solid transparent;
+  box-shadow: 0 0 0 3px rgba(10, 102, 194, 0.2);
 }
 
 .button {
