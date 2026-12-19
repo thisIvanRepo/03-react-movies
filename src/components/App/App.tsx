@@ -7,6 +7,7 @@ import Loader from '../Loader/Loader';
 import MovieGrid from '../MovieGrid/MovieGrid';
 import MovieModal from '../MovieModal/MovieModal';
 import SearchBar from '../SearchBar/SearchBar';
+import styles from './App.module.css';
 
 export default function App() {
   const [movies, setMovies] = useState<Movie[]>([]);
@@ -39,7 +40,7 @@ export default function App() {
   };
 
   return (
-    <>
+    <div className={styles.app}>
       <SearchBar onSubmit={handleSearch} />
       <main>
         {isLoading && <Loader />}
@@ -55,6 +56,6 @@ export default function App() {
         />
       )}
       <Toaster position="top-center" />
-    </>
+    </div>
   );
 }

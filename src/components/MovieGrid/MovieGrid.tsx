@@ -25,7 +25,7 @@ export default function MovieGrid({ movies, onSelect }: MovieGridProps) {
                 loading="lazy"
               />
             ) : (
-              <span className={styles.noImage}>No poster</span>
+              <span className={styles.image} />
             )}
             <span className={styles.title}>{movie.title}</span>
           </button>

@@ -14,6 +14,14 @@ ul {
   list-style: none;
 }
 
+/* Movie cards are buttons, so clear the default button look */
+li > button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+}
+
 img {
   display: block;
   max-width: 100%;
