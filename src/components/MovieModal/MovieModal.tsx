@@ -38,16 +38,13 @@ export default function MovieModal({ movie, onClose }: MovieModalProps) {
       className={styles.backdrop}
       role="dialog"
       aria-modal="true"
-      aria-label={movie.title}
       onClick={handleBackdropClick}
     >
       <div className={styles.modal}>
         <button
           className={styles.closeButton}
-          type="button"
           aria-label="Close modal"
           onClick={onClose}
-          autoFocus
         >
           &times;
         </button>
@@ -55,7 +52,7 @@ export default function MovieModal({ movie, onClose }: MovieModalProps) {
           <img
             className={styles.image}
             src={`https://image.tmdb.org/t/p/original${imagePath}`}
-            alt=""
+            alt={movie.title}
           />
         )}
         <div className={styles.content}>
@@ -65,7 +62,7 @@ export default function MovieModal({ movie, onClose }: MovieModalProps) {
             <strong>Release Date:</strong> {movie.release_date || 'Unknown'}
           </p>
           <p>
-            <strong>Rating:</strong> {movie.vote_average.toFixed(1)}/10
+            <strong>Rating:</strong> {movie.vote_average}/10
           </p>
         </div>
       </div>

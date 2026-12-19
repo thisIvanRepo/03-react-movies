@@ -35,7 +35,6 @@ export default function SearchBar({ onSubmit }: SearchBarProps) {
             name="query"
             autoComplete="off"
             placeholder="Search movies..."
-            aria-label="Search movies"
             autoFocus
           />
           <button className={styles.button} type="submit">

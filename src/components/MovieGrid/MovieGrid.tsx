@@ -11,24 +11,20 @@ export default function MovieGrid({ movies, onSelect }: MovieGridProps) {
     <ul className={styles.grid}>
       {movies.map((movie) => (
         <li key={movie.id}>
-          <button
-            className={styles.card}
-            type="button"
-            onClick={() => onSelect(movie)}
-          >
+          <div className={styles.card} onClick={() => onSelect(movie)}>
             {/* TMDB has no poster for some movies */}
             {movie.poster_path ? (
               <img
                 className={styles.image}
                 src={`https://image.tmdb.org/t/p/w500${movie.poster_path}`}
-                alt=""
+                alt={movie.title}
                 loading="lazy"
               />
             ) : (
-              <span className={styles.image} />
+              <div className={styles.image} />
             )}
-            <span className={styles.title}>{movie.title}</span>
-          </button>
+            <h2 className={styles.title}>{movie.title}</h2>
+          </div>
         </li>
       ))}
     </ul>
